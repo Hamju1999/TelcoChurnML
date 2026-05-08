@@ -1,0 +1,23 @@
+artifact_path: file:C:/Users/hamza/Downloads/TelcoChurnML/mlruns/1/models/m-d4eaeaaf92e14f5391e3145a10339e9c/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.13.1
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.8.0
+    skops_trusted_types: null
+mlflow_version: 3.12.0
+model_id: m-d4eaeaaf92e14f5391e3145a10339e9c
+model_size_bytes: 334323
+model_uuid: m-d4eaeaaf92e14f5391e3145a10339e9c
+prompts: null
+run_id: d07b5b858c094e42804a5184e535c97a
+utc_time_created: '2026-05-07 20:12:34.696590'
