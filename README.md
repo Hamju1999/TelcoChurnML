@@ -236,5 +236,5 @@ MLflow 3.12 deprecated the Staging/Production stage system. The `@production` al
 ## Author
 
 **Mohammad Hamza Piracha** |
-Applied AI Engineer & Data Scientist |
+Data Scientist & Applied AI Engineer |
 [LinkedIn](https://www.linkedin.com/in/hamza-piracha) | hamzapiracha@live.com
